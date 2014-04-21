@@ -38,3 +38,16 @@ if (typeof define === 'function' && define.amd) {
 	root.Animal = factory(root.jQuery);
 }
 ```
+
+Теперь в нашем `app.js` мы можем написать следующий код для использования модуля `Animal`:
+
+```
+require(['animal'], function(Animal) {
+	var pet = new Animal('Дрозд');
+	pet.showName();
+});
+```
+
+Стоит помнить, что нигде кроме callback-функции переменная Animal доступна не будет.
+
+Если бы мы подключили файл `animal.js` через тег `script`, то в коде мы погли бы избавиться от обертки ] `require` и сразу использовать класс `Animal`, посколу он уже бы был в `window`.
