@@ -1,6 +1,7 @@
 ### JavaScript
 * [[Подключение скриптов с RequireJS|JavaScript:-RequireJS]]
 * [[Яндекс.Карты|JavaScript:-Yandex-Maps]]
+* [[Пример модуля|JavaScript:-Modules]]
 
 ### Верстка
 * [[Хлебные крошки (breadcrumbs)|Layout:-Breadcrumbs]]
