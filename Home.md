@@ -8,5 +8,8 @@
 * [[Fotorama|Layout:-Fotorama]]
 * [[Избавляемся от H1 в TopBar|Layout:-TopBar-H1]]
 
+### Перед релизом
+* [[Настраиваем robots.txt|Pre-release:-robots.txt]]
+
 ### Прочее
 * [[Полезные ссылки|Полезные-ссылки]]
