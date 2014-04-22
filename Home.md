@@ -10,6 +10,7 @@
 
 ### Перед релизом
 * [[Настраиваем robots.txt|Pre-release:-robots.txt]]
+* [[Добавляем humans.txt|Pre-release:-humans.txt]]
 
 ### Прочее
 * [[Полезные ссылки|Полезные-ссылки]]
