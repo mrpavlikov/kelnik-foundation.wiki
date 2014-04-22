@@ -8,6 +8,13 @@ require.config({
 
 ```
 
+В ключ `shim` конфига добавим экспорт:
+```
+'ymaps': {
+	exports: 'ymaps'
+}
+```
+
 Теперь мы можем в любой момент загрузить их с помощью `require`, используя в качестве идентификатора библиотеки строку `ymaps`.
 
 Положим, мы хотим, чтобы карты отображались в контейнере с идентификатором `map`. Добавим следующий код в app.js:
@@ -16,16 +23,16 @@ require.config({
 (function(cont) {
 	if (!cont.length) return;
 
-	require(['ymaps'], function(){
+	require(['ymaps'], function(ymaps) {
 		ymaps.ready(initMap);
-	});
 
-	function initMap() {
-		var myMap = new ymaps.Map(cont.attr('id'), {
-			center: [60.153151, 30.286574],
-			zoom: 13
-		});
-	}
+		function initMap() {
+			var myMap = new ymaps.Map(cont.attr('id'), {
+				center: [60.153151, 30.286574],
+				zoom: 13
+			});
+		}
+	});
 })($('#map'));
 ```
 
