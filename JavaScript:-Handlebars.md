@@ -1,4 +1,6 @@
-При использовании шаблонизатора Handlebars самая "дорогая" операция - компилирование шаблона. Используя gulp мы можем [прекомпилировать](http://handlebarsjs.com/precompilation.html) шаблоны заранее и использовать "облегченную" версию библиотеки Handlebars - handlebars.runtime.
+При использовании шаблонизатора Handlebars самая "дорогая" операция - компилирование шаблона `Handlebars.compile()`. Используя gulp мы можем [прекомпилировать](http://handlebarsjs.com/precompilation.html) шаблоны заранее и использовать "облегченную" версию библиотеки Handlebars - handlebars.runtime.
+
+Каждый шаблон хранится в отдельном файле:
 
 * `dist/templates` исходники шаблонов
 * `www/js/templates` скомпилированные шаблоны
