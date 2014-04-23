@@ -1,5 +1,3 @@
-# Kelnik Style Guide
-
 Этот гайд является форком [гайда для node.js](https://github.com/felixge/node-style-guide).
 
 ## Табуляция для отступов
