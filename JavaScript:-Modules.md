@@ -12,11 +12,11 @@
 }(this, function ($) {
 	var Animal = function(name) {
 		this.name = name;
-	}
+	};
 
 	Animal.prototype.showName = function() {
 		$('#animal-name').text(this.name);
-	}
+	};
 
 	return Animal;
 }));
