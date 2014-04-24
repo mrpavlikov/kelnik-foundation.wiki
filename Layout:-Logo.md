@@ -33,7 +33,6 @@ ks.hover(function(){
 	
 	ks.on('mouseenter mouseleave', function changeKsText() {
 		var curText = ksText.text();
-
 		ksText.text(ks.data(dataKey));
 		ks.data(dataKey, curText);
 	});
