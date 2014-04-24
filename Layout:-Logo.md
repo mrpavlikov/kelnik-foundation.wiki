@@ -30,11 +30,11 @@ ks.hover(function(){
 (function logoTextToggle(logo) {
 	var logoText = logo.find('span');
 	var list = [logoText.text(), logo.data('hover-text')];
-	var i = 1;
+	var i = 0;
 
 	logo.on('mouseenter mouseleave', function changeText() {
-		logoText.text(list[i]);
-		i = ++i & 1;				
+		i = ++i & 1;
+		logoText.text(list[i]);				
 	});
 })($('#ks'));
 ```
