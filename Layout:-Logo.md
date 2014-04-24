@@ -19,7 +19,7 @@ ks.hover(function(){
 Разметка:
 
 ```
-<a href="http://kelnik.ru" target="_blank" id="ks" class="ks" data-alttext="для тех, кто едет">
+<a href="http://kelnik.ru" target="_blank" id="ks" class="ks" data-hover-text="для тех, кто едет">
 	Сделано <br><span>в Кельнике</span>
 </a>
 ```
