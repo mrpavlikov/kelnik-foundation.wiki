@@ -28,13 +28,13 @@ ks.hover(function(){
 
 ```
 (function ksToggle(ks) {
-	var ksText = ks.find('span');
-	var dataKey = 'hover-text';
+	var ksText = ks.find('span');	
+	var hoverText = ks.data('hover-text');
 	
 	ks.on('mouseenter mouseleave', function changeKsText() {
 		var curText = ksText.text();
-		ksText.text(ks.data(dataKey));
-		ks.data(dataKey, curText);
+		ksText.text(hoverText);
+		hoverText = curText;
 	});
 })($('#ks'));
 ```
