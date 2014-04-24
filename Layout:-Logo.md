@@ -27,15 +27,15 @@ ks.hover(function(){
 Код:
 
 ```
-(function ksToggle(ks) {
-    var ksText = ks.find('span');
-    var txt = [ksText.text(), ks.data('hover-text')];
-    var i = 1;
+(function logoTextToggle(logo) {
+	var logoText = logo.find('span');
+	var list = [logoText.text(), logo.data('hover-text')];
+	var i = 1;
 
-    ks.on('mouseenter mouseleave', function changeKsText() {
-    	ksText.text(txt[i]);
-    	i = ++i & 1;
-    });
+	logo.on('mouseenter mouseleave', function changeText() {
+		logoText.text(list[i]);
+		i = ++i & 1;				
+	});
 })($('#ks'));
 ```
 
