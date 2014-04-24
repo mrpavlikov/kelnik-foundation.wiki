@@ -28,14 +28,14 @@ ks.hover(function(){
 
 ```
 (function ksToggle(ks) {
-	var ksText = ks.find('span');	
-	var hoverText = ks.data('hover-text');
-	
-	ks.on('mouseenter mouseleave', function changeKsText() {
-		var curText = ksText.text();
-		ksText.text(hoverText);
-		hoverText = curText;
-	});
+    var ksText = ks.find('span');
+    var txt = [ksText.text(), ks.data('hover-text')];
+    var i = 1;
+
+    ks.on('mouseenter mouseleave', function changeKsText() {
+    	ksText.text(txt[i]);
+    	i = ++i & 1;
+    });
 })($('#ks'));
 ```
 
