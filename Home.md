@@ -9,6 +9,7 @@
 * [[Хлебные крошки (breadcrumbs)|Layout:-Breadcrumbs]]
 * [[Fotorama|Layout:-Fotorama]]
 * [[Избавляемся от H1 в TopBar|Layout:-TopBar-H1]]
+* [[Ограничиваем popup по ширине|Layout:-Max-width-popup]]
 
 ### Перед релизом
 * [[Настраиваем robots.txt|Pre-release:-robots.txt]]
