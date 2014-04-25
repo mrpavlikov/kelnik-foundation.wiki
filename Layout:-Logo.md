@@ -32,7 +32,7 @@ ks.hover(function(){
 	var list = [logoText.text(), logo.data('hover-text')];
 	var i = 0;
 
-	logo.on('mouseenter mouseleave', function changeText() {
+	logo.hover(function changeText() {
 		i = ++i & 1;
 		logoText.text(list[i]);				
 	});
