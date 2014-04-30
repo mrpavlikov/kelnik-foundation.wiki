@@ -4,6 +4,7 @@
 * [[Яндекс.Карты|JavaScript:-Yandex-Maps]]
 * [[Пример модуля|JavaScript:-Modules]]
 * [[Шаблоны и хелперы Handlebars|JavaScript:-Handlebars]]
+* [[Установка счетчиков Google Analytics, Yandex.Metrika||Javascript:-Counters]]
 
 ### Верстка
 * [[Хлебные крошки (breadcrumbs)|Layout:-Breadcrumbs]]
