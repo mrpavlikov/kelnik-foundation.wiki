@@ -2,12 +2,12 @@
 
 ```
 bower install webfontloader --save-dev
-cd www/js/vendor/webfontloader
 ```
 
 После установки скрипта с помощью `bower` (или если вы просто склонировали этот репозиторий) необходимо его скомпилировать:
 
 ```
+cd www/js/vendor/webfontloader
 rake compile['custom']
 ```
 
