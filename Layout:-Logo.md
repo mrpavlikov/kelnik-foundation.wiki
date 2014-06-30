@@ -1,6 +1,6 @@
 На каждом сайте теперь встречается логотип Кельника, где при наведении меняется текст. Каких только вариантов обработки этого нет. Вот, например, Marvel:
 
-```
+```js
 /* KS LOGO */
 var ks = $('#ks'),
 	ks_link = ks.find('a');
@@ -18,7 +18,7 @@ ks.hover(function(){
 
 Разметка:
 
-```
+```html
 <a href="http://kelnik.ru" target="_blank" id="ks" class="ks" data-hover-text="для тех, кто едет">
 	Сделано <br><span>в Кельнике</span>
 </a>
@@ -26,7 +26,7 @@ ks.hover(function(){
 
 Код:
 
-```
+```js
 (function logoTextToggle(logo) {
 	var logoText = logo.find('span');
 	var list = [logoText.text(), logo.data('hover-text')];
