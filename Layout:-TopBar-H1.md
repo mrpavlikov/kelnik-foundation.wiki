@@ -2,19 +2,19 @@
 
 Было:
 
-```
+```html
 <h1><a href="#">My Site</a></h1>
 ```
 
 Стало:
 
-```
+```html
 <div class=”site-name”><a href="#">My Site</a></div>
 ```
 
-Для того, чтобы это заработало, нужно в app.scss дописать следующие строки:
+Для того, чтобы это заработало, нужно в `app.scss` дописать следующие строки:
 
-```
+```scss
 .top-bar .name .site-name{
         line-height: $topbar-height;
         font-size: $topbar-title-font-size;
