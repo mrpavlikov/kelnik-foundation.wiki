@@ -75,12 +75,24 @@
 var $fotorama = $('.fotorama');
 var $form = $('form');
 var $inputs = $form.find(':input');
+
+var person = {
+    name: 'John Doe',
+    phone: '+7 921 9999999',
+    creditCard: 'Visa'
+};
 ```
 
-Стало:
+Стало после 2х выравниваний:
 
 ```js
 var $fotorama = $('.fotorama');
 var $form     = $('form');
 var $inputs   = $form.find(':input');
+
+var person = {
+    name      : 'John Doe',
+    phone     : '+7 921 9999999',
+    creditCard: 'Visa'
+};
 ```
