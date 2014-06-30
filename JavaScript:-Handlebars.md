@@ -7,7 +7,7 @@
 
 Для того, чтобы загрузить шаблон hello нужно выполнить код:
 
-```
+```js
 require(['templates/hello'], function(template) {
 	console.log(template({
 		name: 'Pavlikov'
@@ -17,7 +17,7 @@ require(['templates/hello'], function(template) {
 
 Если в проекте будут использованы helper'ы, то они все должны быть расположены в файле `dist/js/helpers.js`, например так:
 
-```
+```js
 (function (root, factory) {
     if (typeof define === 'function' && define.amd) {
         define(['handlebars'], factory);
@@ -39,7 +39,7 @@ require(['templates/hello'], function(template) {
 
 В таком случае, если шаблон использует helper'ы, они должны быть добавлены в зависимость:
 
-```
+```js
 require(['templates/hello', 'helpers'], function(template) {
 	console.log(template({
 		name: 'Pavlikov'
