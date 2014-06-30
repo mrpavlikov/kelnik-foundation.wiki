@@ -1,5 +1,6 @@
 ### JavaScript
 * [[Code Style|Javascript:-Code-Style]]
+* [[Настройка JSHint для Sublime|JSHint---Sublime]]
 * [[Подключение скриптов с RequireJS|JavaScript:-RequireJS]]
 * [[Яндекс.Карты|JavaScript:-Yandex-Maps]]
 * [[Пример модуля|JavaScript:-Modules]]
