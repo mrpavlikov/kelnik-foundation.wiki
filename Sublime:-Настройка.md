@@ -96,3 +96,37 @@ var person = {
     creditCard: 'Visa'
 };
 ```
+
+### DocBlockr
+
+Незаменимый помощник в написании комментариев. Перед функцией или блоком кода следует написать `/**` и нажать `Enter`, а структуру комментария плагин инициирует сам. Предположим у нас есть функция:
+
+```js
+var sendSms = function sendSms(person, message) {
+    // ...
+};
+```
+На строчке перед ней вызываем DockBlockr и получаем следующее:
+
+```js
+/**
+ * [sendSms description]
+ * @param  {[type]} person  [description]
+ * @param  {[type]} message [description]
+ * @return {[type]}         [description]
+ */
+var sendSms = function sendSms(person, message) {
+    // ...
+};
+```
+
+Остается только заполнить то, что внутри квадратных скобок, например:
+
+```js
+/**
+ * Функция отправки SMS одному человеку
+ * @param  {Person}  person  объект класса Person, получатель
+ * @param  {String}  message отправляемое сообщение
+ * @return {Boolean}         флаг успешности отправки
+ */
+```
