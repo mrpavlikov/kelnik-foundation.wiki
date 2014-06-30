@@ -22,7 +22,7 @@ $ratio-1-1: (100%);
 
 А в app.scss:
 
-```sass
+```scss
 .embed-container {
 	position: relative;
 	height: 0;
