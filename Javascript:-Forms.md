@@ -16,7 +16,7 @@
 
 Инициализация:
 
-```
+```js
 var $form = $('#form-id');
 var form = new Form($form);
 
