@@ -1,6 +1,6 @@
 Подключение Яндекс.Карты осуществляется асинхронно. Первое, что нам стоит сделать - добавить в config.js путь к библиотеке:
 
-```
+```js
 require.config({
 	paths: {		
 		'ymaps': '//api-maps.yandex.ru/2.0/?load=package.full&lang=ru-RU'
@@ -9,7 +9,8 @@ require.config({
 ```
 
 В ключ `shim` конфига добавим экспорт:
-```
+
+```js
 'ymaps': {
 	exports: 'ymaps'
 }
@@ -19,7 +20,7 @@ require.config({
 
 Положим, мы хотим, чтобы карты отображались в контейнере с идентификатором `map`. Добавим следующий код в app.js:
 
-```
+```js
 (function(cont) {
 	if (!cont.length) return;
 
@@ -40,7 +41,7 @@ require.config({
 
 Для того, чтобы карта адаптивно пережималась мы можем использовать трюк, как с [[фоторамой|Layout:-Fotorama]], обернув карту в `.embed-container` wrapper и навесив класс `.element` на сам контейнер карты:
 
-```
+```html
 <div class="embed-container ratio-16-9">
 	<div id="map" class="element"></div>
 </div>
