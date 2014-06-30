@@ -2,7 +2,7 @@
 
 Итак в контейнер фоторамы надо добавить два класса: `embed-container` и соответствующий изображению `ratio-* класс`. Пример:
 
-```
+```html
 <div class="fotorama embed-container ratio-16-9"
           data-auto="false"
           data-nav="false"
@@ -14,7 +14,7 @@
 
 В _settings_common.scss должны быть строчки:
 
-```
+```sass
 $ratio-16-9: (9%/16%*100%);
 $ratio-4-3: (3%/4%*100%);
 $ratio-1-1: (100%);
@@ -22,7 +22,7 @@ $ratio-1-1: (100%);
 
 А в app.scss:
 
-```
+```sass
 .embed-container {
 	position: relative;
 	height: 0;
@@ -43,7 +43,7 @@ $ratio-1-1: (100%);
 
 _Стандартное подключение_ плагина по классу `fotorama`:
 
-```
+```js
 $('.fotorama').each(function() {
 	var f = $(this);
 	require(['fotorama'], function() {
