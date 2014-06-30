@@ -4,14 +4,18 @@
 
 Установка вручную:
 
-`bower install --save requirejs`
+```bash
+bower install --save requirejs
+```
 
 ***
 
 
 Подключение на странице:
 
-`<script src="/js/vendor/requirejs/require.min.js" data-main="js/config"></script>`
+```html
+<script src="/js/vendor/requirejs/require.min.js" data-main="js/config"></script>
+```
 
 _require.min.js не поставляется в bower версии пакета, для пережатия данного файла используется задание Gulp_
 
