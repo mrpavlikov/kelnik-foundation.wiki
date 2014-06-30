@@ -1,6 +1,6 @@
 Обычный reveal modal в foundation растягивается на 80% экрана. Для того, чтобы ограничить его ширину были добавлены два специальных класса `reveal-modal-alt` и `reveal-modal-inner`. Первый стоит добавить к обертке модала рядом с `reveal-modal`, а контент модала обернуть во враппер со вторым:
 
-```
+```html
 <div id="myModalAlt" class="reveal-modal reveal-modal-alt" data-reveal>
 	<div class="reveal-modal-inner">
 		<h2>Awesome. I have it.</h2>
