@@ -3,7 +3,7 @@
 ### Устанавливаем JSHint
 
 Набираем в консоли:
-```
+```bash
 npm install -g jshint
 ```
 
@@ -24,7 +24,7 @@ npm install -g jshint
 
 Здесь можно поставить проверку "на лету" и т.д., например:
 
-```
+```json
 {
   // Simply using `node` without specifying a path sometimes doesn't work :(
   // https://github.com/victorporof/Sublime-JSHint#oh-noez-command-not-found
