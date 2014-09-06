@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Ubuntu после установки](#ubuntu-после-установки)
+- [1. Ubuntu после установки](#1-ubuntu-после-установки)
   - [Tilda](#tilda)
     - [Terminal](#terminal)
     - [Tilda: установка](#tilda-установка)
@@ -13,7 +13,7 @@
   - [System update](#system-update)
   - [Workspaces: рабочие столы](#workspaces-рабочие-столы)
   - [Software](#software)
-- [LAMP](#lamp)
+- [2. LAMP](#2-lamp)
   - [Apache](#apache)
     - [.htaccess](#htaccess)
     - [mod_rewrite](#mod_rewrite)
@@ -23,20 +23,20 @@
     - [mod_dir](#mod_dir)
   - [PhpMyAdmin](#phpmyadmin)
   - [/var/www: устанавливаем права](#varwww-устанавливаем-права)
-- [Nodejs](#nodejs)
+- [3. Nodejs](#3-nodejs)
   - [Npm пакеты](#npm-пакеты)
-- [Ruby](#ruby)
-- [Git](#git)
+- [4. Ruby](#4-ruby)
+- [5. Git](#5-git)
   - [SSH ключ](#ssh-ключ)
   - [Git clone](#git-clone)
-- [Virtual host](#virtual-host)
+- [6. Virtual host](#6-virtual-host)
   - [Virtual host: создание конфига](#virtual-host-создание-конфига)
   - [Virtual host: включение](#virtual-host-включение)
   - [/etc/hosts](#etchosts)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Ubuntu после установки
+# 1. Ubuntu после установки
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
 
@@ -156,7 +156,7 @@ sudo apt-get update && sudo apt-get upgrade
 * [Google Chrome](https://www.google.com/chrome/browser/) : 64 bit .deb (For Debian/Ubuntu)
 * [Sublime Text 3](http://www.sublimetext.com/3) : Ubuntu 64 bit
 
-# LAMP
+# 2. LAMP
 
 [Wikipedia](https://ru.wikipedia.org/wiki/LAMP):
 
@@ -356,7 +356,7 @@ sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R
 
 Теперь нужно **перелогиниться**, чтобы добавление пользователя в группу www-data возымело силу.
 
-# Nodejs
+# 3. Nodejs
 
 Устанавливаем [nodejs](http://nodejs.org/) и менеджер пакетов [npm](https://www.npmjs.org/)
 
@@ -373,7 +373,7 @@ sudo apt-get install nodejs nodejs-legacy npm
 sudo npm install -g bower jshint jscs csscomb gulp npm-check-updates
 ```
 
-# Ruby
+# 4. Ruby
 
 Устанавливаем Ruby:
 
@@ -387,7 +387,7 @@ sudo apt-get install ruby ruby-compass
 sudo gem install compass sass scss-lint
 ```
 
-# Git
+# 5. Git
 
 Устанавливаем git:
 
@@ -454,7 +454,7 @@ sudo chown <username>:<username> ~/tmp
 npm install
 ```
 
-# Virtual host
+# 6. Virtual host
 
 Например, в Denwer нужно создать в определенной папке новую директорию вида
 *example.local*, и этот домен будет открываться в браузере локально. В Linux эта
