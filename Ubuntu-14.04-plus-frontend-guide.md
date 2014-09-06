@@ -18,11 +18,11 @@
     - [2.1.1. .htaccess](#211-htaccess)
     - [2.1.2. mod_rewrite](#212-mod_rewrite)
   - [2.2. MySql](#22-mysql)
-  - [PHP](#php)
-    - [PHP: установка](#php-установка)
-    - [2.2.1. mod_dir](#221-mod_dir)
-  - [2.3. PhpMyAdmin](#23-phpmyadmin)
-  - [2.4. /var/www: устанавливаем права](#24-varwww-устанавливаем-права)
+  - [2.3. PHP](#23-php)
+    - [2.3.1. PHP: установка](#231-php-установка)
+    - [2.3.2. mod_dir](#232-mod_dir)
+  - [2.4. PhpMyAdmin](#24-phpmyadmin)
+  - [2.5. /var/www: устанавливаем права](#25-varwww-устанавливаем-права)
 - [3. Nodejs](#3-nodejs)
   - [3.1. Npm пакеты](#31-npm-пакеты)
 - [4. Ruby](#4-ruby)
@@ -262,9 +262,9 @@ mysql> show databases;
 exit
 ```
 
-## PHP ###
+## 2.3. PHP
 
-### PHP: установка ####
+### 2.3.1. PHP: установка
 
 ```
 sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd
@@ -280,7 +280,7 @@ Zend Engine v2.5.0, Copyright (c) 1998-2014 Zend Technologies
     with Zend OPcache v7.0.3, Copyright (c) 1999-2014, by Zend Technologies
 ```
 
-### 2.2.1. mod_dir
+### 2.3.2. mod_dir
 
 Подкорректируем настройки Apache, чтобы по умолчанию открывался файл index.php, а не index.html.
 Для этого откроем конфигурационный файл модуля *Dir* веб-сервера Apache в текстовом редакторе:
@@ -303,7 +303,7 @@ sudo gedit /etc/apache2/mods-enabled/dir.conf
 sudo service apache2 restart
 ```
 
-## 2.3. PhpMyAdmin
+## 2.4. PhpMyAdmin
 
 Устанавливаем phpmyadmin. В процессе установки потребуется root'овый пароль от базы данных,
 а также нужно будет ввести пароль для нового пользователя БД *phpmyadmin*.
@@ -338,7 +338,7 @@ sudo service apache2 restart
 Заходить под пользователем `root` не рекоммендуется.
 
 
-## 2.4. /var/www: устанавливаем права
+## 2.5. /var/www: устанавливаем права
 
 В Ubuntu веб-сервер Apache работает от пользователя www-data (группа www-data).
 Мы добавляем Вашего пользователя в эту же группу, а также ставим на */var/www* по умолчанию группу www-data.
