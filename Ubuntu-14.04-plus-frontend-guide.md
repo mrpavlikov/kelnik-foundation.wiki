@@ -34,7 +34,7 @@
   - [6.2 Virtual host: включение](#62-virtual-host-включение)
   - [6.3 /etc/hosts](#63-etchosts)
 - [7. Sublime Text 3](#7-sublime-text-3)
-  - [7.1 Настройки](#71-настройки)
+  - [7.1 настройки](#71-настройки)
   - [Проекты](#проекты)
     - [emmet](#emmet)
     - [alignment](#alignment)
@@ -572,7 +572,7 @@ sudo gedit /etc/hosts
 
 # 7. Sublime Text 3
 
-## 7.1 Настройки
+## 7.1 настройки
 
 Открываем [Sublime Text 3](http://www.sublimetext.com/3) и правим настройки:
 
