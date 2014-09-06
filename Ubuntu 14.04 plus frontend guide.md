@@ -4,10 +4,10 @@
 
 - [1. Ubuntu после установки](#1-ubuntu-после-установки)
   - [1.1 Tilda](#11-tilda)
-    - [1.1.1 Terminal](#111-terminal)
-    - [1.1.2 Tilda: установка](#112-tilda-установка)
-    - [1.1.3 Tilda: настройка](#113-tilda-настройка)
-    - [1.1.4 Tilda: автозапуск](#114-tilda-автозапуск)
+    - [1.1.1 терминал](#111-терминал)
+    - [1.1.2 установка](#112-установка)
+    - [1.1.3 настройка](#113-настройка)
+    - [1.1.4 автозапуск](#114-автозапуск)
   - [1.2 Restircted extras](#12-restircted-extras)
   - [1.3 Unity Tweak Tool](#13-unity-tweak-tool)
   - [1.4 System update](#14-system-update)
@@ -19,10 +19,10 @@
     - [2.1.2 mod_rewrite](#212-mod_rewrite)
   - [2.2 MySql](#22-mysql)
   - [2.3 PHP](#23-php)
-    - [2.3.1 PHP: установка](#231-php-установка)
+    - [2.3.1 установка](#231-установка)
     - [2.3.2 mod_dir](#232-mod_dir)
   - [2.4 PhpMyAdmin](#24-phpmyadmin)
-  - [2.5 /var/www: устанавливаем права](#25-varwww-устанавливаем-права)
+  - [2.5 права](#25-права)
 - [3. Nodejs](#3-nodejs)
   - [3.1 Npm пакеты](#31-npm-пакеты)
 - [4. Ruby](#4-ruby)
@@ -30,26 +30,17 @@
   - [5.1 SSH ключ](#51-ssh-ключ)
   - [5.2 Git clone](#52-git-clone)
 - [6. Virtual host](#6-virtual-host)
-  - [6.1 Virtual host: создание конфига](#61-virtual-host-создание-конфига)
-  - [6.2 Virtual host: включение](#62-virtual-host-включение)
+  - [6.1 создание конфига](#61-создание-конфига)
+  - [6.2 включение](#62-включение)
   - [6.3 /etc/hosts](#63-etchosts)
 - [7. Sublime Text 3](#7-sublime-text-3)
   - [7.1 настройки](#71-настройки)
-  - [Проекты](#проекты)
-    - [emmet](#emmet)
-    - [alignment](#alignment)
-    - [DocBlockr](#docblockr)
-    - [javascriptnext -es6 syntax](#javascriptnext--es6-syntax)
-    - [less](#less)
-    - [handlebars](#handlebars)
-    - [syntax highlightning for sass](#syntax-highlightning-for-sass)
-    - [csscomb](#csscomb)
-    - [sublimlinter](#sublimlinter)
-    - [sublimelinter-jshint](#sublimelinter-jshint)
-    - [sublimelinter-jscs](#sublimelinter-jscs)
-    - [sublimelinter-contrib-scss-lint](#sublimelinter-contrib-scss-lint)
-    - [sidebarenhancements](#sidebarenhancements)
-    - [markdown preview](#markdown-preview)
+  - [7.2 проекты](#72-проекты)
+  - [7.3 package manager](#73-package-manager)
+  - [7.4 плагины](#74-плагины)
+    - [7.4.1 alignment](#741-alignment)
+    - [7.4.2 javascript next](#742-javascript-next)
+    - [7.4.3 SublimeLinter](#743-sublimelinter)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -63,7 +54,7 @@ Tilda — терминал, доступный в любой момент вре
 Ее удобно для сиюминутных действий (действия с git и т.д.),
 а какой-нибудь gulp или compass можно запустить в обычном терминале.
 
-### 1.1.1 Terminal
+### 1.1.1 терминал
 
 Открываем стандартный терминал с помощью сочетания клавиш:
 
@@ -75,7 +66,7 @@ Tilda — терминал, доступный в любой момент вре
 
 Убираем галку с *Use colors from system theme*, ставим *Green on Black*
 
-### 1.1.2 Tilda: установка
+### 1.1.2 установка
 
 Устанавливаем:
 
@@ -88,7 +79,7 @@ sudo apt-get install tilda
 >
 > Меню в котором можно воспользоваться поиском как по локальным (установленные приложения, файлы и папки, музыка), так и по удалённым (доступные для установки приложения, видео на YouTube).
 
-### 1.1.3 Tilda: настройка
+### 1.1.3 настройка
 
 В настройках меняем:
 
@@ -100,7 +91,7 @@ sudo apt-get install tilda
 
 Теперь по хоткею `F1` на любом рабочем столе будет открываться терминал
 
-### 1.1.4 Tilda: автозапуск
+### 1.1.4 автозапуск
 
 Ищем в *Dash* приложение *Startup Applications*, жмем `Add`, указываем:
 
@@ -281,7 +272,7 @@ exit
 
 ## 2.3 PHP
 
-### 2.3.1 PHP: установка
+### 2.3.1 установка
 
 ```
 sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd
@@ -355,7 +346,7 @@ sudo service apache2 restart
 Заходить под пользователем `root` не рекоммендуется.
 
 
-## 2.5 /var/www: устанавливаем права
+## 2.5 права
 
 В Ubuntu веб-сервер Apache работает от пользователя www-data (группа www-data).
 Мы добавляем Вашего пользователя в эту же группу, а также ставим на */var/www* по умолчанию группу www-data.
@@ -484,7 +475,7 @@ npm install
 Впоследствии для каждого проекта (папки в */var/www/*) нужно будет делать свой
 конфигурационный файл.
 
-## 6.1 Virtual host: создание конфига
+## 6.1 создание конфига
 
 Зайдем в папку, в которой лежат все конфиги виртуальных хостов:
 
@@ -531,7 +522,7 @@ sudo gedit foundation.local.conf
 </VirtualHost>
 ```
 
-## 6.2 Virtual host: включение
+## 6.2 включение
 
 Мы добавили конфигурацию нового виртуального хоста. Создали мы его в папке
 *sites-available*, что как бы намекает нам, что этот конфиг *доступен*, но не *включен*.
@@ -601,53 +592,69 @@ sudo gedit /etc/hosts
 }
 ```
 
-## Проекты
+## 7.2 проекты
+
 Создаем папку под проекты
 
+```bash
 mkdir ~/Projects
+```
 
-Open Folder /var/www/kelnik-foundation
+Открыаем директорию *Open Folder* -> */var/www/kelnik-foundation* и сохраняем
+*Save Project As* в папку Projects. Между проектами можно переключаться с помощью
+комбинации клавиш `ctrl` + `alt` + `p`
 
-Save Project As сохраняем в Projects
+## 7.3 package manager
 
-Устанавливаем Package Manager (https://sublime.wbond.net/installation)
-
-ctrl + `~`
+Устанавливаем [Package Manager](https://sublime.wbond.net/installation):
+открываем консоль Sublime с помощью `ctrl` + `~`, вставляем текст и жмем `enter`:
 
 ```
 import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330c659d4bb41d3bdf022e94cab3cd0'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://sublime.wbond.net/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)
 ```
 
-Устанавливаем плагины
+## 7.4 плагины
 
-`ctrl` + `shift` + `p` install package
+Открываем менеджер пакетов с помощью комбинации клавиш `ctrl` + `shift` + `p`,
+ищем *install package*. Нам понадобятся:
 
-### emmet
+* [Side​Bar​Enhancements](https://github.com/titoBouzout/SideBarEnhancements)
+* [Emmet](https://github.com/sergeche/emmet-sublime)
+* [Alignment](http://wbond.net/sublime_packages/alignment)
+* [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
+* [Csscomb](https://github.com/csscomb/sublime-csscomb)
 
-### alignment
+* [JavaScript Next](https://github.com/Benvie/JavaScriptNext.tmLanguage)
+* [Less](https://github.com/danro/LESS-sublime)
+* [Handlebars](https://github.com/daaain/Handlebars)
+* [Syntax Highlighting for Sass](https://github.com/P233/Syntax-highlighting-for-Sass) именно его, не scss и не sass
 
-### DocBlockr
+* [SublimeLinter](http://www.sublimelinter.com/en/latest/)
+* [Sublime​Linter-jshint](https://github.com/SublimeLinter/SublimeLinter-jshint)
+* [Sublime​Linter-jscs](https://sublime.wbond.net/packages/SublimeLinter-jscs)
+* [Sublime​Linter-contrib-scss-lint](https://github.com/attenzione/SublimeLinter-scss-lint)
 
-### javascriptnext -es6 syntax
-Открываем js файл, View -> Syntax -> Open all with current extension as -> javascriptnext -es6 syntax -> javascript next
+### 7.4.1 alignment
 
-### less
+Плагин для выравнивания строчек. По-умолчанию выравнивает по знаку `=`. Идем в настройки плагина и добаляем выравнивание по двоеточию:
 
-### handlebars
+*Preferences* -> *Package Settings* -> *Alignment* -> *Settings* -> *User*
 
-### syntax highlightning for sass
+```json
+{
+    "alignment_chars": ["=", ":"],
+    "alignment_space_chars": ["=", ":"]
+}
+```
 
-не sass а именно этот
+### 7.4.2 javascript next
 
-### csscomb
+Открываем любой js файл и ставим всем javascript файлам:
 
-### sublimlinter
+*View* -> *Syntax* -> *Open all with current extension as* -> *javascriptnext -es6 syntax* -> *javascript next*
 
-Tools -> SublimeLinter -> Lint Mode -> Background / Save
+### 7.4.3 SublimeLinter
 
-### sublimelinter-jshint
-### sublimelinter-jscs
-### sublimelinter-contrib-scss-lint
+Выбираем режим работы линтера:
 
-### sidebarenhancements
-### markdown preview
+*Tools* -> *SublimeLinter* -> *Lint Mode* -> *Background / Save*
