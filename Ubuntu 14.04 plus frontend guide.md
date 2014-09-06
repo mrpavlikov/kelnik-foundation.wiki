@@ -1,12 +1,12 @@
-## Post install
+# Post install
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
 
-### Tilda
+## Tilda
 
 Tilda — терминал, доступный в любой момент времени по горячей клавише.
 
-#### Terminal
+### Terminal
 
 Открываем стандартный терминал с помощью сочетания клавиш:
 
@@ -18,7 +18,9 @@ Tilda — терминал, доступный в любой момент вре
 
 Убираем галку с *Use colors from system theme*, ставим *Green on Black*
 
-#### Tilda install
+### Tilda install
+
+Устанавливаем:
 
 ```bash
 sudo apt-get install tilda
@@ -26,9 +28,10 @@ sudo apt-get install tilda
 Ищем в Dash: нажимаем клавишу `Super`, пишем `Tilda`, запускаем
 
 > **Главное меню (Dash)**
+>
 > Меню в котором можно воспользоваться поиском как по локальным (установленные приложения, файлы и папки, музыка), так и по удалённым (доступные для установки приложения, видео на YouTube).
 
-#### Tilda setup
+### Tilda setup
 
 В настройках меняем:
 
@@ -40,7 +43,7 @@ sudo apt-get install tilda
 
 Теперь по хоткею `F1` на любом рабочем столе будет открываться терминал
 
-#### Tilda autorun
+### Tilda autorun
 
 Ищем в *Dash* приложение *Startup Applications*, жмем `Add`, указываем:
 
@@ -49,17 +52,17 @@ sudo apt-get install tilda
 | Name:    | Tilda    |
 | Command: | tilda    |
 
-### Restircted extras
+## Restircted extras
 
-http://help.ubuntu.ru/manual/%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE
+[help.ubuntu.ru](http://help.ubuntu.ru/manual/%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE)
 
-> К сожалению1), в Ubuntu по умолчанию не входят библиотеки поддержки многих популярных форматов мультимедиа-файлов, а так же некоторые другие нужные программы, например, flash-плагин для интернет-браузера и набор шрифтов Microsoft. Поэтому всё это необходимо ставить дополнительно из репозиториев.
+> К сожалению, в Ubuntu по умолчанию не входят библиотеки поддержки многих популярных форматов мультимедиа-файлов, а так же некоторые другие нужные программы, например, flash-плагин для интернет-браузера и набор шрифтов Microsoft. Поэтому всё это необходимо ставить дополнительно из репозиториев.
 
 ```bash
 sudo apt-get install ubuntu-restricted-extras
 ```
 
-### Unity Tweak Tool
+## Unity Tweak Tool
 
 По умолчанию Ubuntu поставляется окружением рабочего стола [Unity](http://help.ubuntu.ru/wiki/unity).
 Будем ориентироваться на него. Установим твикер:
@@ -70,10 +73,13 @@ sudo apt-get install unity-tweak-tool
 
 Запускаем, правим
 
-* *Launcher* -> *Search*: ускоряем поиск приложений убирая галки с *Search online sources*, *Show "More Suggestion"*, *Enable search of your files*
+* *Launcher* -> *Search*: ускоряем поиск приложений убирая галки с
+    * *Search online sources*
+    * *Show "More Suggestion"*
+    * *Enable search of your files*
 * *Switcher* -> убираем *Display "Show Desktop" icon* из `alt` + `tab`
 
-### System update
+## System update
 
 Обновляем систему
 
@@ -81,7 +87,7 @@ sudo apt-get install unity-tweak-tool
 sudo apt-get update && sudo apt-get upgrade
 ```
 
-### Workspaces
+## Workspaces
 
 Включаем дополнительные рабочие столы: в *Dash* вводим `appearance`, во вкладке Behavior отмечаем галку *Enable workspaces*.
 
@@ -102,7 +108,7 @@ sudo apt-get update && sudo apt-get upgrade
 3. Терминалы
 4. Почта и прочее
 
-### Software
+## Software
 
 Скачиваем и устанавливаем следующие программы:
 
