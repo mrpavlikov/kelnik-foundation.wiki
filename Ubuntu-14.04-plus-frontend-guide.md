@@ -29,6 +29,10 @@
 - [Git](#git)
   - [SSH ключ](#ssh-ключ)
   - [Git clone](#git-clone)
+- [Virtual host](#virtual-host)
+  - [Virtual host: создание конфига](#virtual-host-создание-конфига)
+  - [Virtual host: включение](#virtual-host-включение)
+  - [/etc/hosts](#etchosts)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -39,6 +43,8 @@
 ## Tilda
 
 Tilda — терминал, доступный в любой момент времени по горячей клавише.
+Ее удобно для сиюминутных действий (действия с git и т.д.),
+а какой-нибудь gulp или compass можно запустить в обычном терминале.
 
 ### Terminal
 
@@ -173,7 +179,7 @@ sudo apt-get install apache2
 
 Проверяем, что Apache установился, зайдя в браузере по адресу [http://localhost](http://localhost).
 
-Все веб-серверы будут лежать внутри папки `/var/www`, добавляем ее в закладки [Nautilus](http://help.ubuntu.ru/wiki/nautilus)(проводника) для быстрого доступа:
+Все веб-серверы будут лежать внутри папки `/var/www`, добавляем ее в закладки [Nautilus](http://help.ubuntu.ru/wiki/nautilus) (проводника) для быстрого доступа:
 
 *Computer* -> *var* -> *www* -> нажимаем `Ctrl` + D
 
@@ -447,3 +453,102 @@ sudo chown <username>:<username> ~/tmp
 ```bash
 npm install
 ```
+
+# Virtual host
+
+Например, в Denwer создать в определенной папке новую директорию вида
+example.local и этот домен будет открываться в браузере локально. В Linux эта
+процедура чуть сложнее.
+
+Чуть раньше мы склонировали в папку */var/www/kelnik-foundation* репозиторий.
+Положим, мы хотим, чтобы этот виртуальный хост имел имя foundation.local.
+
+Первое, что нам нужно сделать — создать конфигурацию.
+Впоследствии для каждого проекта (папки в */var/www/*) нужно будет делать свой
+конфигурационный файл.
+
+## Virtual host: создание конфига
+
+Зайдем в папку, в которой лежат все конфиги виртуальных хостов:
+
+```bash
+cd /etc/apache2/sites-available/
+```
+
+В этой папке есть шаблонный конфиг `000-default.conf`, скопируем его и назовем по имени домена,
+по которому он будет открываться `foundation.local.conf`:
+
+```bash
+sudo cp 000-default.conf foundation.local.conf
+```
+
+**Важно**: у конфига всегда должно быть расширение `.conf`!
+
+Откроем вновь созданный файл в текстовом редакторе:
+
+```bash
+sudo gedit foundation.local.conf
+```
+
+* Удалим комментарии
+* В качестве имени сервера укажем foundation.local
+* Добавим параметр *ServerAlias*, чтобы проект открывался также по адресу *www.foundation.local*
+* Укажем в качестве *DocumentRoot* (публичная часть) папку, в которую мы склонировали проект. Здесь следует обратить внимание на **www** на конце, публичная директория на уровень глубже папки проекта.
+* Добавим префикс `foundation.local-` к именам файлов ErrorLog и CustomLog, чтобы логи для каждого проекта велись отдельно
+* Для примера добавим переменную окружения, обозначающую, например, для Zend, что проект работает в режиме *разработки*, от этого параметра может зависеть вывод ошибок и т.д.
+
+В итоге конфиг должен выглядеть примерно так:
+
+```
+<VirtualHost *:80>
+    ServerName foundation.local
+    ServerAlias www.foundation.local
+
+    ServerAdmin webmaster@localhost
+    DocumentRoot /var/www/kelnik-foundation/www
+
+    SetEnv APPLICATION_ENV "development"
+
+    ErrorLog ${APACHE_LOG_DIR}/foundation.local-error.log
+    CustomLog ${APACHE_LOG_DIR}/foundation.local-access.log combined
+</VirtualHost>
+```
+
+## Virtual host: включение
+
+Мы добавили конфигурацию нового виртуального хоста. Создали мы его в папке
+*sites-available*, что как бы намекает нам, что этот конфиг *доступен*, но не включен.
+Каждый конфиг, который мы создаем нужно включать:
+
+```bash
+sudo a2ensite foundation.local.conf
+```
+
+На заметку:
+
+* В любой момент виртуальный хост можно выключить командой `a2dissite`, при этом его конфиг не сотрется.
+* Выполнить команду `a2ensite` и прочие [команды Apache](https://help.ubuntu.com/14.04/serverguide/httpd.html) команду можно из любой папки, кнопка `tab` совершит автодополнение в любом случае, так как система знает, где находятся конфигурационные файлы каждой такой команды
+
+Для вступления настроек в силу перезапускаем Apache:
+
+```bash
+sudo service apache2 restart
+```
+
+## /etc/hosts
+
+Последнее приготовление, нужно *рассказать* нашей системе, что адреса, указанные
+для виртуального хоста должна открываться локально. Откроем файл */etc/hosts*:
+
+```bash
+sudo gedit /etc/hosts
+```
+
+И добавим в конец строчки:
+
+```
+127.0.0.1   foundation.local
+127.0.0.1   www.foundation.local
+```
+
+Готово! Проверяем, что все работает: [http://foundation.local/example.html](http://foundation.local/example.html)
