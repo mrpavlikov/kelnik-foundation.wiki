@@ -2,9 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Ubuntu 14.04 + frontend](#ubuntu-1404--frontend)
-  - [Содержание](#содержание)
-  - [после установки](#после-установки)
+  - [После установки](#после-установки)
     - [Tilda](#tilda)
       - [Стандартный терминал](#стандартный-терминал)
       - [Установка Tilda](#установка-tilda)
@@ -49,7 +47,7 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-## после установки
+## После установки
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
 
