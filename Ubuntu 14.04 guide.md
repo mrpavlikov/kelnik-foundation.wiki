@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-  - [После установки](#после-установки)
+  - [После установки](#После-установки)
     - [Tilda](#tilda)
       - [Стандартный терминал](#стандартный-терминал)
       - [Установка Tilda](#установка-tilda)
