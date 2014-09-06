@@ -33,6 +33,23 @@
   - [6.1 Virtual host: создание конфига](#61-virtual-host-создание-конфига)
   - [6.2 Virtual host: включение](#62-virtual-host-включение)
   - [6.3 /etc/hosts](#63-etchosts)
+- [7. Sublime Text 3](#7-sublime-text-3)
+  - [7.1 Настройки](#71-настройки)
+  - [Проекты](#проекты)
+    - [emmet](#emmet)
+    - [alignment](#alignment)
+    - [DocBlockr](#docblockr)
+    - [javascriptnext -es6 syntax](#javascriptnext--es6-syntax)
+    - [less](#less)
+    - [handlebars](#handlebars)
+    - [syntax highlightning for sass](#syntax-highlightning-for-sass)
+    - [csscomb](#csscomb)
+    - [sublimlinter](#sublimlinter)
+    - [sublimelinter-jshint](#sublimelinter-jshint)
+    - [sublimelinter-jscs](#sublimelinter-jscs)
+    - [sublimelinter-contrib-scss-lint](#sublimelinter-contrib-scss-lint)
+    - [sidebarenhancements](#sidebarenhancements)
+    - [markdown preview](#markdown-preview)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -552,3 +569,85 @@ sudo gedit /etc/hosts
 ```
 
 Готово! Проверяем, что все работает: [http://foundation.local/example.html](http://foundation.local/example.html)
+
+# 7. Sublime Text 3
+
+## 7.1 Настройки
+
+Открываем [Sublime Text 3](http://www.sublimetext.com/3) и правим настройки:
+
+*Preferences* -> *Setings* -> *User*
+
+```json
+{
+    "auto_find_in_selection": true,
+    "default_line_ending": "unix",
+    "ensure_newline_at_eof_on_save": true,
+    "fallback_encoding": "Cyrillic (Windows 1251)",
+    "highlight_modified_tabs": true,
+    "ignored_packages":
+    [
+        "Vintage"
+    ],
+    "match_brackets_angle": true,
+    "rulers":
+    [
+        80,
+        120
+    ],
+    "show_encoding": true,
+    "translate_tabs_to_spaces": true,
+    "trim_trailing_white_space_on_save": true
+}
+```
+
+## Проекты
+Создаем папку под проекты
+
+mkdir ~/Projects
+
+Open Folder /var/www/kelnik-foundation
+
+Save Project As сохраняем в Projects
+
+Устанавливаем Package Manager (https://sublime.wbond.net/installation)
+
+ctrl + `~`
+
+```
+import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330c659d4bb41d3bdf022e94cab3cd0'; pf = 'Package Control.sublime-package'; ipp = sublime.installed_packages_path(); urllib.request.install_opener( urllib.request.build_opener( urllib.request.ProxyHandler()) ); by = urllib.request.urlopen( 'http://sublime.wbond.net/' + pf.replace(' ', '%20')).read(); dh = hashlib.sha256(by).hexdigest(); print('Error validating download (got %s instead of %s), please try manual install' % (dh, h)) if dh != h else open(os.path.join( ipp, pf), 'wb' ).write(by)
+```
+
+Устанавливаем плагины
+
+`ctrl` + `shift` + `p` install package
+
+### emmet
+
+### alignment
+
+### DocBlockr
+
+### javascriptnext -es6 syntax
+Открываем js файл, View -> Syntax -> Open all with current extension as -> javascriptnext -es6 syntax -> javascript next
+
+### less
+
+### handlebars
+
+### syntax highlightning for sass
+
+не sass а именно этот
+
+### csscomb
+
+### sublimlinter
+
+Tools -> SublimeLinter -> Lint Mode -> Background / Save
+
+### sublimelinter-jshint
+### sublimelinter-jscs
+### sublimelinter-contrib-scss-lint
+
+### sidebarenhancements
+### markdown preview
