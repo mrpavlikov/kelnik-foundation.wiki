@@ -2,51 +2,51 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [Ubuntu после установки](#ubuntu-после-установки)
-  - [Tilda](#tilda)
-    - [Terminal](#terminal)
-    - [Tilda: установка](#tilda-установка)
-    - [Tilda: настройка](#tilda-настройка)
-    - [Tilda: автозапуск](#tilda-автозапуск)
-  - [Restircted extras](#restircted-extras)
-  - [Unity Tweak Tool](#unity-tweak-tool)
-  - [System update](#system-update)
-  - [Workspaces: рабочие столы](#workspaces-рабочие-столы)
-  - [Software](#software)
-- [LAMP](#lamp)
-  - [Apache](#apache)
-    - [.htaccess](#htaccess)
-    - [mod_rewrite](#mod_rewrite)
-  - [MySql](#mysql)
+- [1. Ubuntu после установки](#1-ubuntu-после-установки)
+  - [1.1. Tilda](#11-tilda)
+    - [1.1.1. Terminal](#111-terminal)
+    - [1.1.2. Tilda: установка](#112-tilda-установка)
+    - [1.1.3. Tilda: настройка](#113-tilda-настройка)
+    - [1.1.4. Tilda: автозапуск](#114-tilda-автозапуск)
+  - [1.2. Restircted extras](#12-restircted-extras)
+  - [1.3. Unity Tweak Tool](#13-unity-tweak-tool)
+  - [1.4. System update](#14-system-update)
+  - [1.5. Workspaces: рабочие столы](#15-workspaces-рабочие-столы)
+  - [1.6. Software](#16-software)
+- [2. LAMP](#2-lamp)
+  - [2.1. Apache](#21-apache)
+    - [2.1.1. .htaccess](#211-htaccess)
+    - [2.1.2. mod_rewrite](#212-mod_rewrite)
+  - [2.2. MySql](#22-mysql)
   - [PHP](#php)
     - [PHP: установка](#php-установка)
-    - [mod_dir](#mod_dir)
-  - [PhpMyAdmin](#phpmyadmin)
-  - [/var/www: устанавливаем права](#varwww-устанавливаем-права)
-- [Nodejs](#nodejs)
-  - [Npm пакеты](#npm-пакеты)
-- [Ruby](#ruby)
-- [Git](#git)
-  - [SSH ключ](#ssh-ключ)
-  - [Git clone](#git-clone)
-- [Virtual host](#virtual-host)
-  - [Virtual host: создание конфига](#virtual-host-создание-конфига)
-  - [Virtual host: включение](#virtual-host-включение)
-  - [/etc/hosts](#etchosts)
+    - [2.2.1. mod_dir](#221-mod_dir)
+  - [2.3. PhpMyAdmin](#23-phpmyadmin)
+  - [2.4. /var/www: устанавливаем права](#24-varwww-устанавливаем-права)
+- [3. Nodejs](#3-nodejs)
+  - [3.1. Npm пакеты](#31-npm-пакеты)
+- [4. Ruby](#4-ruby)
+- [5. Git](#5-git)
+  - [5.1. SSH ключ](#51-ssh-ключ)
+  - [5.2. Git clone](#52-git-clone)
+- [6. Virtual host](#6-virtual-host)
+  - [6.1. Virtual host: создание конфига](#61-virtual-host-создание-конфига)
+  - [6.2. Virtual host: включение](#62-virtual-host-включение)
+  - [6.3. /etc/hosts](#63-etchosts)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# Ubuntu после установки
+# 1. Ubuntu после установки
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
 
-## Tilda
+## 1.1. Tilda
 
 Tilda — терминал, доступный в любой момент времени по горячей клавише.
 Ее удобно для сиюминутных действий (действия с git и т.д.),
 а какой-нибудь gulp или compass можно запустить в обычном терминале.
 
-### Terminal
+### 1.1.1. Terminal
 
 Открываем стандартный терминал с помощью сочетания клавиш:
 
@@ -58,7 +58,7 @@ Tilda — терминал, доступный в любой момент вре
 
 Убираем галку с *Use colors from system theme*, ставим *Green on Black*
 
-### Tilda: установка
+### 1.1.2. Tilda: установка
 
 Устанавливаем:
 
@@ -71,7 +71,7 @@ sudo apt-get install tilda
 >
 > Меню в котором можно воспользоваться поиском как по локальным (установленные приложения, файлы и папки, музыка), так и по удалённым (доступные для установки приложения, видео на YouTube).
 
-### Tilda: настройка
+### 1.1.3. Tilda: настройка
 
 В настройках меняем:
 
@@ -83,7 +83,7 @@ sudo apt-get install tilda
 
 Теперь по хоткею `F1` на любом рабочем столе будет открываться терминал
 
-### Tilda: автозапуск
+### 1.1.4. Tilda: автозапуск
 
 Ищем в *Dash* приложение *Startup Applications*, жмем `Add`, указываем:
 
@@ -92,7 +92,7 @@ sudo apt-get install tilda
 | Name:    | Tilda    |
 | Command: | tilda    |
 
-## Restircted extras
+## 1.2. Restircted extras
 
 [help.ubuntu.ru](http://help.ubuntu.ru/manual/%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE):
 
@@ -102,7 +102,7 @@ sudo apt-get install tilda
 sudo apt-get install ubuntu-restricted-extras
 ```
 
-## Unity Tweak Tool
+## 1.3. Unity Tweak Tool
 
 По умолчанию Ubuntu поставляется окружением рабочего стола [Unity](http://help.ubuntu.ru/wiki/unity).
 Будем ориентироваться на него. Установим твикер:
@@ -119,7 +119,7 @@ sudo apt-get install unity-tweak-tool
     * *Enable search of your files*
 * *Switcher* -> убираем *Display "Show Desktop" icon* из `alt` + `tab`
 
-## System update
+## 1.4. System update
 
 Обновляем систему
 
@@ -127,7 +127,7 @@ sudo apt-get install unity-tweak-tool
 sudo apt-get update && sudo apt-get upgrade
 ```
 
-## Workspaces: рабочие столы
+## 1.5. Workspaces: рабочие столы
 
 Включаем дополнительные рабочие столы: в *Dash* вводим `appearance`, во вкладке Behavior отмечаем галку *Enable workspaces*.
 
@@ -148,7 +148,7 @@ sudo apt-get update && sudo apt-get upgrade
 3. Терминалы
 4. Почта и прочее
 
-## Software
+## 1.6. Software
 
 Скачиваем и устанавливаем следующие программы:
 
@@ -156,7 +156,7 @@ sudo apt-get update && sudo apt-get upgrade
 * [Google Chrome](https://www.google.com/chrome/browser/) : 64 bit .deb (For Debian/Ubuntu)
 * [Sublime Text 3](http://www.sublimetext.com/3) : Ubuntu 64 bit
 
-# LAMP
+# 2. LAMP
 
 [Wikipedia](https://ru.wikipedia.org/wiki/LAMP):
 
@@ -169,7 +169,7 @@ sudo apt-get update && sudo apt-get upgrade
 
 Если Вы до этого использовали Windows, то, скорее всего локальные веб-серверы обслуживал Denwer. Теперь же мы установим все, как на настоящих серверах.
 
-## Apache
+## 2.1. Apache
 
 Устанавливаем Apache 2:
 
@@ -185,7 +185,7 @@ sudo apt-get install apache2
 
 Теперь папка `/var/www` должна появиться во вкладке **Bookmarks**, между **Devices** и **Network**.
 
-### .htaccess
+### 2.1.1. .htaccess
 
 По умолчанию файлы **.htaccess** отключены, включим их отредактировав конфигурационный сервер Apache:
 
@@ -215,7 +215,7 @@ AllowOverride All
 sudo service apache2 restart
 ```
 
-### mod_rewrite
+### 2.1.2. mod_rewrite
 
 Включим модуль рерайтов, без него работает редкий сайт:
 
@@ -223,7 +223,7 @@ sudo service apache2 restart
 sudo a2enmod rewrite && sudo service apache2 restart
 ```
 
-## MySql
+## 2.2. MySql
 
 Устанавливаем mysql. В процессе установки Вас попросят ввести root'овый пароль для базы.
 
@@ -262,9 +262,9 @@ mysql> show databases;
 exit
 ```
 
-## PHP
+## PHP ###
 
-### PHP: установка
+### PHP: установка ####
 
 ```
 sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd
@@ -280,7 +280,7 @@ Zend Engine v2.5.0, Copyright (c) 1998-2014 Zend Technologies
     with Zend OPcache v7.0.3, Copyright (c) 1999-2014, by Zend Technologies
 ```
 
-### mod_dir
+### 2.2.1. mod_dir
 
 Подкорректируем настройки Apache, чтобы по умолчанию открывался файл index.php, а не index.html.
 Для этого откроем конфигурационный файл модуля *Dir* веб-сервера Apache в текстовом редакторе:
@@ -303,7 +303,7 @@ sudo gedit /etc/apache2/mods-enabled/dir.conf
 sudo service apache2 restart
 ```
 
-## PhpMyAdmin
+## 2.3. PhpMyAdmin
 
 Устанавливаем phpmyadmin. В процессе установки потребуется root'овый пароль от базы данных,
 а также нужно будет ввести пароль для нового пользователя БД *phpmyadmin*.
@@ -338,7 +338,7 @@ sudo service apache2 restart
 Заходить под пользователем `root` не рекоммендуется.
 
 
-## /var/www: устанавливаем права
+## 2.4. /var/www: устанавливаем права
 
 В Ubuntu веб-сервер Apache работает от пользователя www-data (группа www-data).
 Мы добавляем Вашего пользователя в эту же группу, а также ставим на */var/www* по умолчанию группу www-data.
@@ -356,7 +356,7 @@ sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R
 
 Теперь нужно **перелогиниться**, чтобы добавление пользователя в группу www-data возымело силу.
 
-# Nodejs
+# 3. Nodejs
 
 Устанавливаем [nodejs](http://nodejs.org/) и менеджер пакетов [npm](https://www.npmjs.org/)
 
@@ -364,7 +364,7 @@ sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R
 sudo apt-get install nodejs nodejs-legacy npm
 ```
 
-## Npm пакеты
+## 3.1. Npm пакеты
 
 Устанваливаем необходимые пакеты с флагом `-g`, глобально.
 После этого любой из этих пакетов мы сможем использовать в терминале, как обычную команду.
@@ -373,7 +373,7 @@ sudo apt-get install nodejs nodejs-legacy npm
 sudo npm install -g bower jshint jscs csscomb gulp npm-check-updates
 ```
 
-# Ruby
+# 4. Ruby
 
 Устанавливаем Ruby:
 
@@ -387,7 +387,7 @@ sudo apt-get install ruby ruby-compass
 sudo gem install compass sass scss-lint
 ```
 
-# Git
+# 5. Git
 
 Устанавливаем git:
 
@@ -402,7 +402,7 @@ git config --global user.email "you@example.com"
 git config --global user.name "Your Name"
 ```
 
-## SSH ключ
+## 5.1. SSH ключ
 
 Генерируем ssh ключ, указав в комментарии свой email:
 
@@ -429,7 +429,7 @@ Enter passphrase (empty for no passphrase)
 cat ~/.ssh/id_rsa.pub
 ```
 
-## Git clone
+## 5.2. Git clone
 
 Проверяем, что git и ключ работают:
 
@@ -454,7 +454,7 @@ sudo chown <username>:<username> ~/tmp
 npm install
 ```
 
-# Virtual host
+# 6. Virtual host
 
 Например, в Denwer нужно создать в определенной папке новую директорию вида
 *example.local*, и этот домен будет открываться в браузере локально. В Linux эта
@@ -467,7 +467,7 @@ npm install
 Впоследствии для каждого проекта (папки в */var/www/*) нужно будет делать свой
 конфигурационный файл.
 
-## Virtual host: создание конфига
+## 6.1. Virtual host: создание конфига
 
 Зайдем в папку, в которой лежат все конфиги виртуальных хостов:
 
@@ -514,7 +514,7 @@ sudo gedit foundation.local.conf
 </VirtualHost>
 ```
 
-## Virtual host: включение
+## 6.2. Virtual host: включение
 
 Мы добавили конфигурацию нового виртуального хоста. Создали мы его в папке
 *sites-available*, что как бы намекает нам, что этот конфиг *доступен*, но не *включен*.
@@ -535,7 +535,7 @@ sudo a2ensite foundation.local.conf
 sudo service apache2 restart
 ```
 
-## /etc/hosts
+## 6.3. /etc/hosts
 
 Последнее приготовление, нужно *рассказать* нашей системе, что адреса, указанные
 для виртуального хоста должны открываться локально. Редактируем файл */etc/hosts*:
