@@ -20,5 +20,6 @@
 * [[Добавляем humans.txt|Pre-release:-humans.txt]]
 
 ### Прочее
+* [[Ubuntu 14.04 для frontend разработки|Ubuntu-14.04-plus-frontend-guide]]
 * [[Настраиваем Sublime Text|Sublime:-Настройка]]
 * [[Полезные ссылки|Полезные-ссылки]]
