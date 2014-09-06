@@ -1,0 +1,449 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Ubuntu после установки](#ubuntu-после-установки)
+  - [Tilda](#tilda)
+    - [Terminal](#terminal)
+    - [Tilda: установка](#tilda-установка)
+    - [Tilda: настройка](#tilda-настройка)
+    - [Tilda: автозапуск](#tilda-автозапуск)
+  - [Restircted extras](#restircted-extras)
+  - [Unity Tweak Tool](#unity-tweak-tool)
+  - [System update](#system-update)
+  - [Workspaces: рабочие столы](#workspaces-рабочие-столы)
+  - [Software](#software)
+- [LAMP](#lamp)
+  - [Apache](#apache)
+    - [.htaccess](#htaccess)
+    - [mod_rewrite](#mod_rewrite)
+  - [MySql](#mysql)
+  - [PHP](#php)
+    - [PHP: установка](#php-установка)
+    - [mod_dir](#mod_dir)
+  - [PhpMyAdmin](#phpmyadmin)
+  - [/var/www: устанавливаем права](#varwww-устанавливаем-права)
+- [Nodejs](#nodejs)
+  - [Npm пакеты](#npm-пакеты)
+- [Ruby](#ruby)
+- [Git](#git)
+  - [SSH ключ](#ssh-ключ)
+  - [Git clone](#git-clone)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Ubuntu после установки
+
+Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
+
+## Tilda
+
+Tilda — терминал, доступный в любой момент времени по горячей клавише.
+
+### Terminal
+
+Открываем стандартный терминал с помощью сочетания клавиш:
+
+`ctrl` + `alt` + `t`
+
+Меняем цвет терминала:
+
+*Edit* -> *Profile Preferences* -> *Colors*
+
+Убираем галку с *Use colors from system theme*, ставим *Green on Black*
+
+### Tilda: установка
+
+Устанавливаем:
+
+```bash
+sudo apt-get install tilda
+```
+Ищем в Dash: нажимаем клавишу `Super`, пишем `Tilda`, запускаем
+
+> **Главное меню (Dash)**
+>
+> Меню в котором можно воспользоваться поиском как по локальным (установленные приложения, файлы и папки, музыка), так и по удалённым (доступные для установки приложения, видео на YouTube).
+
+### Tilda: настройка
+
+В настройках меняем:
+
+1. Ставим галку на *Start Tilda hidden*
+2. Во вкладке *Appearance* ставим height 30% и width 100%
+3. В *Extras* включаем прозрачность: *Enable Transparency*
+4. Там же устанавливаем уровень прозрачности на свой вкус *Level of Transparency*
+5. Во вкладке *Сolors* ставим тему *Green on Black*
+
+Теперь по хоткею `F1` на любом рабочем столе будет открываться терминал
+
+### Tilda: автозапуск
+
+Ищем в *Dash* приложение *Startup Applications*, жмем `Add`, указываем:
+
+| Поле     | Значение |
+|----------|----------|
+| Name:    | Tilda    |
+| Command: | tilda    |
+
+## Restircted extras
+
+[help.ubuntu.ru](http://help.ubuntu.ru/manual/%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D0%B5_%D0%BF%D0%BE):
+
+> К сожалению, в Ubuntu по умолчанию не входят библиотеки поддержки многих популярных форматов мультимедиа-файлов, а так же некоторые другие нужные программы, например, flash-плагин для интернет-браузера и набор шрифтов Microsoft. Поэтому всё это необходимо ставить дополнительно из репозиториев.
+
+```bash
+sudo apt-get install ubuntu-restricted-extras
+```
+
+## Unity Tweak Tool
+
+По умолчанию Ubuntu поставляется окружением рабочего стола [Unity](http://help.ubuntu.ru/wiki/unity).
+Будем ориентироваться на него. Установим твикер:
+
+```
+sudo apt-get install unity-tweak-tool
+```
+
+Запускаем, правим
+
+* *Launcher* -> *Search*: ускоряем поиск приложений убирая галки с
+    * *Search online sources*
+    * *Show "More Suggestion"*
+    * *Enable search of your files*
+* *Switcher* -> убираем *Display "Show Desktop" icon* из `alt` + `tab`
+
+## System update
+
+Обновляем систему
+
+```
+sudo apt-get update && sudo apt-get upgrade
+```
+
+## Workspaces: рабочие столы
+
+Включаем дополнительные рабочие столы: в *Dash* вводим `appearance`, во вкладке Behavior отмечаем галку *Enable workspaces*.
+
+Теперь можно переключать рабочий стол по сочетанию клавиш:
+
+`Ctrl` + `Alt` + `Стрелка`
+
+Перетащить окно между рабочими столами можно с помощью:
+
+`Ctrl` + `Alt` + `Shift` + `Стрелка`
+
+Посмотреть остальные хоткеи можно зажав клавишу `Super`.
+
+Я, например, организую рабочие столы так
+
+1. Браузеры
+2. Редактор
+3. Терминалы
+4. Почта и прочее
+
+## Software
+
+Скачиваем и устанавливаем следующие программы:
+
+* [Skype](http://www.skype.com/ru/download-skype/skype-for-computer/) : Ubuntu 12.04 multiarch
+* [Google Chrome](https://www.google.com/chrome/browser/) : 64 bit .deb (For Debian/Ubuntu)
+* [Sublime Text 3](http://www.sublimetext.com/3) : Ubuntu 64 bit
+
+# LAMP
+
+[Wikipedia](https://ru.wikipedia.org/wiki/LAMP):
+
+> LAMP — акроним, обозначающий набор (комплекс) серверного программного обеспечения, широко используемый во Всемирной паутине. LAMP назван по первым буквам входящих в его состав компонентов:
+>
+> * Linux — операционная система Linux;
+> * Apache — веб-сервер;
+> * MariaDB / MySQL — СУБД;
+> * PHP — язык программирования, используемый для создания веб-приложений (помимо PHP могут подразумеваться другие языки, такие как Perl и Python).
+
+Если Вы до этого использовали Windows, то, скорее всего локальные веб-серверы обслуживал Denwer. Теперь же мы установим все, как на настоящих серверах.
+
+## Apache
+
+Устанавливаем Apache 2:
+
+```bash
+sudo apt-get install apache2
+```
+
+Проверяем, что Apache установился, зайдя в браузере по адресу [http://localhost](http://localhost).
+
+Все веб-серверы будут лежать внутри папки `/var/www`, добавляем ее в закладки [Nautilus](http://help.ubuntu.ru/wiki/nautilus)(проводника) для быстрого доступа:
+
+*Computer* -> *var* -> *www* -> нажимаем `Ctrl` + D
+
+Теперь папка `/var/www` должна появиться во вкладке **Bookmarks**, между **Devices** и **Network**.
+
+### .htaccess
+
+По умолчанию файлы **.htaccess** отключены, включим их отредактировав конфигурационный сервер Apache:
+
+```bash
+sudo gedit /etc/apache2/apache2.conf
+```
+
+Ищем в нем настройки папки */var/www*:
+
+```
+<Directory /var/www/>
+    Options Indexes FollowSymLinks
+    AllowOverride None
+    Require all granted
+</Directory>
+```
+
+Заменим в ней директиву *AllowOverride*:
+
+```
+AllowOverride All
+```
+
+После изменения любых настроек в конфиге Apache его нужно перезапустить, чтобы изменения вступили в силу:
+
+```bash
+sudo service apache2 restart
+```
+
+### mod_rewrite
+
+Включим модуль рерайтов, без него работает редкий сайт:
+
+```bash
+sudo a2enmod rewrite && sudo service apache2 restart
+```
+
+## MySql
+
+Устанавливаем mysql. В процессе установки Вас попросят ввести root'овый пароль для базы.
+
+```bash
+sudo apt-get install mysql-server php5-mysql
+```
+
+Создаем структуру базы данных:
+
+```bash
+sudo mysql_install_db
+```
+
+Удаляем default'ные настройки:
+
+```bash
+sudo mysql_secure_installation
+```
+
+Сначала вводим пароль, который указали при установке, на вопрос *Change the root password* отвечаем **n**, на остальные вопросы отвечаем по умолчанию (то, что выделено большой буквой).
+
+Проверяем установку, вводим три команды (первая попросит пароль от базы данных):
+
+```bash
+mysql -uroot -p
+mysql> show databases;
++--------------------+
+| Database           |
++--------------------+
+| information_schema |
+| mysql              |
+| performance_schema |
++--------------------+
+3 rows in set (0.00 sec)
+
+exit
+```
+
+## PHP
+
+### PHP: установка
+
+```
+sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd
+```
+
+Проверяем, что php установился:
+
+```bash
+php -v
+PHP 5.5.9-1ubuntu4.3 (cli) (built: Jul  7 2014 16:36:58)
+Copyright (c) 1997-2014 The PHP Group
+Zend Engine v2.5.0, Copyright (c) 1998-2014 Zend Technologies
+    with Zend OPcache v7.0.3, Copyright (c) 1999-2014, by Zend Technologies
+```
+
+### mod_dir
+
+Подкорректируем настройки Apache, чтобы по умолчанию открывался файл index.php, а не index.html.
+Для этого откроем конфигурационный файл модуля *Dir* веб-сервера Apache в текстовом редакторе:
+
+```bash
+sudo gedit /etc/apache2/mods-enabled/dir.conf
+```
+
+Заменим в нем список индексных файлов, удалив ненужные:
+
+```
+<IfModule mod_dir.c>
+	DirectoryIndex index.php index.html
+</IfModule>
+```
+
+Сохраняем и перезапускаем Apache:
+
+```bash
+sudo service apache2 restart
+```
+
+## PhpMyAdmin
+
+Устанавливаем phpmyadmin. В процессе установки потребуется root'овый пароль от базы данных,
+а также нужно будет ввести пароль для нового пользователя БД *phpmyadmin*.
+
+```bash
+sudo apt-get install phpmyadmin
+```
+
+Открываем настройки Apache:
+
+```bash
+sudo gedit /etc/apache2/apache2.conf
+```
+
+Добавляем в конец строчку
+
+```
+Include /etc/phpmyadmin/apache.conf
+```
+
+Перезапускаем apache:
+
+```bash
+sudo service apache2 restart
+```
+
+Проверяем, что phpmyadmin работает, зайдя в браузере по адресу:
+
+[http://localhost/phpmyadmin](http://localhost/phpmyadmin)
+
+В качестве логина следует вводить `phpmyadmin`, пароль Вы задавали в процессе установки.
+Заходить под пользователем `root` не рекоммендуется.
+
+
+## /var/www: устанавливаем права
+
+В Ubuntu веб-сервер Apache работает от пользователя www-data (группа www-data).
+Мы добавляем Вашего пользователя в эту же группу, а также ставим на */var/www* по умолчанию группу www-data.
+Если этого не сделать, то когда Вы будете создавать файлы в этой папке, они будут создаваться от группы <username> и у Apache не будет к ним доступа на запись.
+
+Подробнее про команды:
+* [chmod](https://ru.wikipedia.org/wiki/Chmod)
+* [chown](https://ru.wikipedia.org/wiki/Chown)
+
+В качестве `<username>` нужно указать имя своего пользователя:
+
+```
+sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R g+rw /var/www; find /var/www -type d -print0 | sudo xargs -0 chmod g+s
+```
+
+Теперь нужно **перелогиниться**, чтобы добавление пользователя в группу www-data возымело силу.
+
+# Nodejs
+
+Устанавливаем [nodejs](http://nodejs.org/) и менеджер пакетов [npm](https://www.npmjs.org/)
+
+```bash
+sudo apt-get install nodejs nodejs-legacy npm
+```
+
+## Npm пакеты
+
+Устанваливаем необходимые пакеты с флагом `-g`, глобально.
+После этого любой из этих пакетов мы сможем использовать в терминале, как обычную команду.
+
+```bash
+sudo npm install -g bower jshint jscs csscomb gulp npm-check-updates
+```
+
+# Ruby
+
+Устанавливаем Ruby:
+
+```bash
+sudo apt-get install ruby ruby-compass
+```
+
+Устанавливаем gem'ы:
+
+```bash
+sudo gem install compass sass scss-lint
+```
+
+# Git
+
+Устанавливаем git:
+
+```bash
+sudo apt-get install git
+```
+
+Указываем свои email и имя:
+
+```
+git config --global user.email "you@example.com"
+git config --global user.name "Your Name"
+```
+
+## SSH ключ
+
+Генерируем ssh ключ, указав в комментарии свой email:
+
+```bash
+ssh-keygen -t rsa -C "your@email.com"
+```
+
+Сохраняем в директории по умолчанию (жмем `enter`):
+
+```
+Enter file in which to save the key (/home/koste/.ssh/id_rsa):
+```
+
+Указываем passphrase для разблокировки ключа.
+Этот пароль нужно будет вводить один раз за сеанс работы с системой (т.е. после каждого логина).
+
+```
+Enter passphrase (empty for no passphrase)
+```
+
+Чтобы посмотреть ключ и скопировать его для добавления на Github / Gitlab / Bitbucket мы можем воспользоваться командой `cat`:
+
+```bash
+cat ~/.ssh/id_rsa.pub
+```
+
+## Git clone
+
+Проверяем, что git и ключ работают:
+
+```bash
+cd /var/www
+git clone git@github.com:mrpavlikov/kelnik-foundation.git kelnik-foundation
+cd kelnik-foundation
+npm install
+```
+
+Если *npm* в процессе установки начнет ругаться, что ему не хватает прав,
+то скорее всего в домашней директории создалась папка **tmp** от пользователя *root*.
+Исправляем запуском команды
+
+```bash
+sudo chown <username>:<username> ~/tmp
+```
+
+после чего заново запускаем
+
+```bash
+npm install
+```
