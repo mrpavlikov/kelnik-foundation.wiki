@@ -14,7 +14,8 @@ Tilda — терминал, доступный в любой момент вре
 
 Меняем цвет терминала:
 
-`Edit` -> `Profile Preferences` -> `Colors`
+*Edit* -> *Profile Preferences* -> *Colors*
+
 Убираем галку с *Use colors from system theme*, ставим *Green on Black*
 
 #### Установка Tilda
@@ -30,7 +31,7 @@ sudo apt-get install tilda
 
 1. Ставим галку на *Start Tilda hidden*
 2. Во вкладке *Appearance* ставим height 30% и width 100%
-3. В *Extras* включаем прозрачность: *Enable Transparency* и
+3. В *Extras* включаем прозрачность: *Enable Transparency*
 4. Там же устанавливаем уровень прозрачности на свой вкус *Level of Transparency*
 5. Во вкладке *Сolors* ставим тему *Green on Black*
 
