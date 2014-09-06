@@ -1,6 +1,4 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+# Содержание 
 
 - [1. Ubuntu после установки](#1-ubuntu-после-установки)
   - [1.1 Tilda](#11-tilda)
@@ -41,8 +39,11 @@
     - [7.4.1 alignment](#741-alignment)
     - [7.4.2 javascript next](#742-javascript-next)
     - [7.4.3 SublimeLinter](#743-sublimelinter)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+- [8. Photoshop](#8-photoshop)
+  - [8.1 Wine](#81-wine)
+  - [8.2 Winetricks](#82-winetricks)
+    - [8.2.1 Photoshop: установка](#821-photoshop-установка)
+- [9. Sources](#9-sources)
 
 # 1. Ubuntu после установки
 
@@ -649,10 +650,80 @@ import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330
 
 Открываем любой js файл и ставим всем javascript файлам:
 
-*View* -> *Syntax* -> *Open all with current extension as* -> *javascriptnext -es6 syntax* -> *javascript next*
+*View* -> *Syntax* -> *Open all with current extension as* -> *JavaScriptNext - ES6 Syntax* -> *JavaScript Next*
 
 ### 7.4.3 SublimeLinter
 
 Выбираем режим работы линтера:
 
 *Tools* -> *SublimeLinter* -> *Lint Mode* -> *Background / Save*
+
+# 8. Photoshop
+
+Как ни крутись, пока что без Photoshop'а пока не получается. На Ubuntu 14.04
+установились следующие версии:
+
+* Photoshop CS5 (копия с Windows с лицензией)
+* Photoshop CS6 (trial)
+* Photoshop CC (trial)
+
+Так или иначе, для любой из данных версий сначала придется выполнить одни и те же
+манипуляции.
+
+## 8.1 Wine
+
+Устанавливаем последнюю на данный момент ветку 1.7:
+
+```bash
+sudo add-apt-repository ppa:ubuntu-wine/ppa
+sudo apt-get update
+sudo apt-get install wine1.7 winetricks
+```
+
+Удаляем префикс:
+
+```bash
+rm -rf ~/.wine
+```
+
+Создаем новый 32битный:
+
+
+```bash
+WINEARCH=win32 WINEPREFIX=~/.wine winecfg
+```
+
+Выбираем windows 7, жмем ok.
+
+## 8.2 Winetricks
+
+Для установки-работы Photoshop понадобится установить следующие библиотеки:
+
+```bash
+winetricks gdiplus atmlib ie6 msxml3 msxml6 vcrun2005sp1 vcrun2008 fontsmooth-rgb
+```
+
+Некоторые пакеты, например ie6 и msxml3 приостановят инсталляцию и попросят
+скачать определенный файл самостоятельно, после чего положить его в конкретную
+папку. Браузер перейдет на url, а файловый менеджер откроет нужную папку автоматически.
+Если же этого не случилось, то можно всю информацию посмотреть в сообщении консоли.
+После того как нужный файл окажется в новой папке, перезапускаем команду (нажать стрелку вверх в консоли, enter).
+
+### 8.2.1 Photoshop: установка
+
+В зависимости от типа установки (перенос лицензии с Windows или новой) варианты дальнейших дествий могут
+разниться. Можно запустить .exe инсталятор двойным кликом, как обычный файл, можно
+перенести ключ из реестра Windows на Ubuntu вместе с самими файлами и точно так же запустить.
+
+Сылки по теме:
+
+* [Photoshop CS5](https://appdb.winehq.org/objectManager.php?sClass=version&iId=20158) копирование с Windows (howto)
+* [Photoshop CS6](http://ajwebdesigner.in/blog/install-photoshop-cs6-on-linux-ubuntu-13-04/)
+* [Photoshop CC](http://softhelp.org.ua/?p=5653)
+
+# 9. Sources
+
+* https://www.digitalocean.com/community/tutorials/how-to-install-linux-apache-mysql-php-lamp-stack-on-ubuntu-14-04
+* http://www.krizna.com/ubuntu/install-phpmyadmin-ubuntu-14-04/
+* http://askubuntu.com/questions/19898/whats-the-simplest-way-to-edit-and-add-files-to-var-www
+* http://www.enqlu.com/2014/03/how-to-install-latest-version-wine-on-ubuntu-14-04-or-linux-mint-17-via-ppa.html
