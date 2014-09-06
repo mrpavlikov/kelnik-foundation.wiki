@@ -623,12 +623,10 @@ import urllib.request,os,hashlib; h = '7183a2d3e96f11eeadd761d777e62404' + 'e330
 * [Alignment](http://wbond.net/sublime_packages/alignment)
 * [DocBlockr](https://github.com/spadgos/sublime-jsdocs)
 * [Csscomb](https://github.com/csscomb/sublime-csscomb)
-
 * [JavaScript Next](https://github.com/Benvie/JavaScriptNext.tmLanguage)
 * [Less](https://github.com/danro/LESS-sublime)
 * [Handlebars](https://github.com/daaain/Handlebars)
 * [Syntax Highlighting for Sass](https://github.com/P233/Syntax-highlighting-for-Sass) именно его, не scss и не sass
-
 * [SublimeLinter](http://www.sublimelinter.com/en/latest/)
 * [Sublime​Linter-jshint](https://github.com/SublimeLinter/SublimeLinter-jshint)
 * [Sublime​Linter-jscs](https://sublime.wbond.net/packages/SublimeLinter-jscs)
