@@ -2,7 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
 
-- [1 Ubuntu после установки](#1-ubuntu-после-установки)
+- [1. Ubuntu после установки](#1-ubuntu-после-установки)
   - [1.1 Tilda](#11-tilda)
     - [1.1.1 Terminal](#111-terminal)
     - [1.1.2 Tilda: установка](#112-tilda-установка)
@@ -13,7 +13,7 @@
   - [1.4 System update](#14-system-update)
   - [1.5 Workspaces: рабочие столы](#15-workspaces-рабочие-столы)
   - [1.6 Software](#16-software)
-- [2 LAMP](#2-lamp)
+- [2. LAMP](#2-lamp)
   - [2.1 Apache](#21-apache)
     - [2.1.1 .htaccess](#211-htaccess)
     - [2.1.2 mod_rewrite](#212-mod_rewrite)
@@ -23,20 +23,20 @@
     - [2.3.2 mod_dir](#232-mod_dir)
   - [2.4 PhpMyAdmin](#24-phpmyadmin)
   - [2.5 /var/www: устанавливаем права](#25-varwww-устанавливаем-права)
-- [3 Nodejs](#3-nodejs)
+- [3. Nodejs](#3-nodejs)
   - [3.1 Npm пакеты](#31-npm-пакеты)
-- [4 Ruby](#4-ruby)
-- [5 Git](#5-git)
+- [4. Ruby](#4-ruby)
+- [5. Git](#5-git)
   - [5.1 SSH ключ](#51-ssh-ключ)
   - [5.2 Git clone](#52-git-clone)
-- [6 Virtual host](#6-virtual-host)
+- [6. Virtual host](#6-virtual-host)
   - [6.1 Virtual host: создание конфига](#61-virtual-host-создание-конфига)
   - [6.2 Virtual host: включение](#62-virtual-host-включение)
   - [6.3 /etc/hosts](#63-etchosts)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# 1 Ubuntu после установки
+# 1. Ubuntu после установки
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
 
@@ -156,7 +156,7 @@ sudo apt-get update && sudo apt-get upgrade
 * [Google Chrome](https://www.google.com/chrome/browser/) : 64 bit .deb (For Debian/Ubuntu)
 * [Sublime Text 3](http://www.sublimetext.com/3) : Ubuntu 64 bit
 
-# 2 LAMP
+# 2. LAMP
 
 [Wikipedia](https://ru.wikipedia.org/wiki/LAMP):
 
@@ -356,7 +356,7 @@ sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R
 
 Теперь нужно **перелогиниться**, чтобы добавление пользователя в группу www-data возымело силу.
 
-# 3 Nodejs
+# 3. Nodejs
 
 Устанавливаем [nodejs](http://nodejs.org/) и менеджер пакетов [npm](https://www.npmjs.org/)
 
@@ -373,7 +373,7 @@ sudo apt-get install nodejs nodejs-legacy npm
 sudo npm install -g bower jshint jscs csscomb gulp npm-check-updates
 ```
 
-# 4 Ruby
+# 4. Ruby
 
 Устанавливаем Ruby:
 
@@ -387,7 +387,7 @@ sudo apt-get install ruby ruby-compass
 sudo gem install compass sass scss-lint
 ```
 
-# 5 Git
+# 5. Git
 
 Устанавливаем git:
 
@@ -454,7 +454,7 @@ sudo chown <username>:<username> ~/tmp
 npm install
 ```
 
-# 6 Virtual host
+# 6. Virtual host
 
 Например, в Denwer нужно создать в определенной папке новую директорию вида
 *example.local*, и этот домен будет открываться в браузере локально. В Linux эта
