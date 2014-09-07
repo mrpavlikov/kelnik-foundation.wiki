@@ -1,6 +1,7 @@
 # Содержание 
 
-- [1. Ubuntu после установки](#1-ubuntu-после-установки)
+- [Ubuntu: установка](#ubuntu-установка)
+- [1. Ubuntu: после установки](#1-ubuntu-после-установки)
   - [1.1 Tilda](#11-tilda)
     - [1.1.1 терминал](#111-терминал)
     - [1.1.2 установка](#112-установка)
@@ -47,9 +48,19 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-# 1. Ubuntu после установки
+# Ubuntu: установка#
 
-Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
+Ubutnu можно поставить единственной системой или параллельно с Windows. Если Вы
+хотите иметь обе системы и Windows еще не стоит, его стоит установить первым,
+иначе он затрет загрузчик Ubuntu.
+
+Скачиваем [Ubuntu](http://www.ubuntu.com/download/desktop), режем DVD (можно флешку, но DVD надежнее),
+грузимся с него и устанавливаем. Чтобы установить Ubuntu совместо с Windows выбираем
+*Install Ubuntu alongisde Windows*. Если вы хотите разбить диск самостоятельно, например
+Windows стоит на ssd, а на hdd Вы хотите поставить Ubuntu, то можно выбрать пункт something else и
+следовать [инструкции](https://sites.google.com/site/easylinuxtipsproject/partitioning) с пункта 7.
+
+# 1. Ubuntu: после установки
 
 ## 1.1 Tilda
 
