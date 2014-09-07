@@ -430,7 +430,7 @@ ssh-keygen -t rsa -C "your@email.com"
 Сохраняем в директории по умолчанию (жмем `enter`):
 
 ```
-Enter file in which to save the key (/home/koste/.ssh/id_rsa):
+Enter file in which to save the key (/home/<username>/.ssh/id_rsa):
 ```
 
 Указываем passphrase для разблокировки ключа.
