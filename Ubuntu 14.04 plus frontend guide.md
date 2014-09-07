@@ -45,6 +45,8 @@
     - [8.2.1 Photoshop: установка](#821-photoshop-установка)
 - [9. Sources](#9-sources)
 
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # 1. Ubuntu после установки
 
 Положим, что у нас на руках свежеустановленная Ubuntu 14.04.
@@ -190,11 +192,15 @@ sudo apt-get install apache2
 
 Проверяем, что Apache установился, зайдя в браузере по адресу [http://localhost](http://localhost).
 
+![localhost](https://cloud.githubusercontent.com/assets/6112323/4177897/f4edc1b0-3666-11e4-8a7e-630acba7749a.png)
+
 Все веб-серверы будут лежать внутри папки `/var/www`, добавляем ее в закладки [Nautilus](http://help.ubuntu.ru/wiki/nautilus) (проводника) для быстрого доступа:
 
 *Computer* -> *var* -> *www* -> нажимаем `Ctrl` + D
 
 Теперь папка `/var/www` должна появиться во вкладке **Bookmarks**, между **Devices** и **Network**.
+
+![favorites](https://cloud.githubusercontent.com/assets/6112323/4177898/f4f86c1e-3666-11e4-8864-df3e25df72f1.png)
 
 ### 2.1.1 .htaccess
 
