@@ -51,14 +51,16 @@
 # 1. Ubuntu: установка
 
 Ubutnu можно поставить единственной системой или параллельно с Windows. Если Вы
-хотите иметь обе системы и Windows еще не стоит, его стоит установить первым,
+хотите иметь обе ОС, и Windows еще не стоит, его следует установить первым,
 иначе он затрет загрузчик Ubuntu.
 
-Скачиваем [Ubuntu](http://www.ubuntu.com/download/desktop), режем DVD (можно флешку, но DVD надежнее),
-грузимся с него и устанавливаем. Чтобы установить Ubuntu совместо с Windows выбираем
+Скачиваем дистрибутив [Ubuntu](http://www.ubuntu.com/download/desktop), режем DVD (можно флешку, но DVD надежнее),
+грузимся с него и устанавливаем. Чтобы поставить Ubuntu совместо с Windows выбираем
 *Install Ubuntu alongisde Windows*. Если вы хотите разбить диск самостоятельно, например
-Windows стоит на ssd, а на hdd Вы хотите поставить Ubuntu, то можно выбрать пункт something else и
+Windows стоит на ssd, а на hdd Вы хотите поставить Ubuntu, то можно выбрать пункт *something else* и
 следовать [инструкции](https://sites.google.com/site/easylinuxtipsproject/partitioning) с пункта 7.
+
+Инструкция по установке с официального сайта: http://www.ubuntu.com/download/desktop/install-ubuntu-desktop
 
 # 2. Ubuntu: после установки
 
