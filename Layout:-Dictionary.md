@@ -57,6 +57,7 @@
 #N
 * ntf - notification
 * num - number
+* nav - navigation
 
 #O
 * opt - options
