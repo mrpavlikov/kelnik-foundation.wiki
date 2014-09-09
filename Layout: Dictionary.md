@@ -2,13 +2,12 @@
 
 
 # A 
-* a - link
-* ac - action
+* act - action
 * add - additional
 * aft - after
 
 # B
-* b - bottom
+* bot - bottom
 * bg - background
 * brd - border
 * btn - button
@@ -17,56 +16,45 @@
 
 * cat - category
 * clr - clear
-* cnt - content | container
+* cont - content | container
 * col - column
 
 #D
 * def - default
 * del - delete
 * descr - description
-* dm - delim
+* dlm - delim
 * dyn - dynamic
 
 #E 
-* er - error
+* err - error
 * el - element
 * ext - external
 
 #F
-* f - footer
-* ft - font
-
-#G 
-* gen - general
+* ftr - footer
 
 #H
-* h - header
+* hdr - header
 * hl - highlight
-* hv - hover
-* hld - holder
+* h - hight
+* hov - hover
 
 #I
-* i - item
-* ic - icon
+* ico - icon
 * img - image
-* ir - input radio
-* is - input submit
-* it - input text
-* itx - textarea
 
 #L
 * l - left
 * lbl - label
-* lk - link
-* lr - layer
-* lst - list
+* lg - large
 
 #M
+* md - medium
 * mod - module
 * mdf - modifier
 
 #N
-* n - name
 * ntf - notification
 * num - number
 
@@ -76,24 +64,21 @@
 
 #P
 * ph - placeholder
-* pht - photo
+* pic - picture
 * priv - privacy
 
 #R
 * r - right
-* rfr - refresh
 
 #S
 * scr - screen
-* scl - scroll
 * sel - select
 * sett - settings
 * sm - small
-* spr - sprite
 
 #T
-* t - title
 * txt - text
 
 #W
-* w - wrapper
+* w - width
+* wrap - wrapper
