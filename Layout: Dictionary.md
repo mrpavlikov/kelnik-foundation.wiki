@@ -79,6 +79,7 @@
 
 #T
 * txt - text
+* ??? - table
 
 #W
 * w - width
