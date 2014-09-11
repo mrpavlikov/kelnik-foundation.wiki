@@ -5,6 +5,7 @@
 * act - action
 * add - additional
 * aft - after
+* alt - alternative
 
 # B
 * bot - bottom
@@ -18,7 +19,7 @@
 * clr - clear
 * cont - content | container
 * col - column
-* ??? - control
+* ctrl - control
 
 #D
 * def - default
