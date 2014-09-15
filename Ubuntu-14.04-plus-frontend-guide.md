@@ -386,6 +386,24 @@ sudo adduser <username> www-data; sudo chgrp -R www-data /var/www; sudo chmod -R
 
 Теперь нужно **перелогиниться**, чтобы добавление пользователя в группу www-data возымело силу.
 
+Apache все еще будет создавать файлы с правами 644 и папки 755, чтобы сделать 664 и 775 соответственно, открываем:
+
+```bash
+sudo gedit /etc/apache2/envvars
+```
+
+Добавляем в конец файла строчку:
+
+```
+umask 002
+```
+
+Перезапускаем Apache:
+
+```bash
+sudo service apache2 restart
+```
+
 # 4. Nodejs
 
 Устанавливаем [nodejs](http://nodejs.org/) и менеджер пакетов [npm](https://www.npmjs.org/)
