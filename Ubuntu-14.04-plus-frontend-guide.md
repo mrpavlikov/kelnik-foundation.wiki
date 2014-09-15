@@ -16,7 +16,9 @@
   - [3.1 Apache](#31-apache)
     - [3.1.1 .htaccess](#311-htaccess)
     - [3.1.2 mod_rewrite](#312-mod_rewrite)
+    - [3.1.3 AddDefaultCharset utf-8](#313-adddefaultcharset-utf-8)
   - [3.2 MySql](#32-mysql)
+    - [3.2.1 mysql и utf-8](#321-mysql-и-utf-8)
   - [3.3 PHP](#33-php)
     - [3.3.1 установка](#331-установка)
     - [3.3.2 mod_dir](#332-mod_dir)
@@ -253,6 +255,26 @@ sudo service apache2 restart
 sudo a2enmod rewrite && sudo service apache2 restart
 ```
 
+### 3.1.3 AddDefaultCharset utf-8
+
+Устанавливаем Apache в качестве кодировки по умолчанию utf-8:
+
+```bash
+sudo gedit /etc/apache2/conf-available/charset.conf
+```
+
+Нужно раскомментировать строчку, убрав `#`
+
+```
+AddDefaultCharset utf-8
+```
+
+И, конечно же, перезапускаем Apache:
+
+```bash
+sudo service apache2 restart
+```
+
 ## 3.2 MySql
 
 Устанавливаем mysql. В процессе установки Вас попросят ввести root'овый пароль для базы.
@@ -290,6 +312,33 @@ mysql> show databases;
 3 rows in set (0.00 sec)
 
 exit
+```
+
+### 3.2.1 mysql и utf-8
+
+Редактируем конфиг mysql.
+
+```bash
+sudo gedit /etc/mysql/my.cnf
+```
+
+Находим в файле соответствующие секции и вписываем туда следующие значения:
+
+
+```
+[client]
+default-character-set   = utf8
+
+[mysqld_safe]
+default-character-set   = utf8
+
+[mysqld]
+collation-server        = utf8_unicode_ci
+init-connect            ='SET NAMES utf8'
+character-set-server    = utf8
+
+[mysql]
+default-character-set   = utf8
 ```
 
 ## 3.3 PHP
