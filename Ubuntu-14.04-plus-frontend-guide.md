@@ -341,12 +341,18 @@ character-set-server    = utf8
 default-character-set   = utf8
 ```
 
+Перезапускаем mysql:
+
+```
+sudo service mysql restart
+```
+
 ## 3.3 PHP
 
 ### 3.3.1 установка
 
 ```
-sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd
+sudo apt-get install php5 libapache2-mod-php5 php5-mcrypt php5-curl php5-gd php5-imagick
 ```
 
 Проверяем, что php установился:
