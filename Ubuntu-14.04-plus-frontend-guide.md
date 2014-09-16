@@ -540,7 +540,7 @@ cat ~/.ssh/id_rsa.pub
 cd /var/www
 git clone git@github.com:mrpavlikov/kelnik-foundation.git kelnik-foundation
 cd kelnik-foundation
-npm install
+npm install && bower install && gulp build
 ```
 
 Если *npm* в процессе установки начнет ругаться, что ему не хватает прав,
@@ -554,7 +554,7 @@ sudo chown <username>:<username> ~/tmp
 после чего заново запускаем
 
 ```bash
-npm install
+npm install && bower install && gulp build
 ```
 
 # 7. Virtual host
