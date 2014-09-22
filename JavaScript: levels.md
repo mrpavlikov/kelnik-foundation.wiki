@@ -33,9 +33,15 @@
 
 # Level 3: Dev senior
 
+* Ajax file upload
+    * Drag & Drop
 * Javascript Module Patterns
 * AMD архитектура (requirejs)
 * Работа с history api
     * Роутеры (sammy.js)
 * Работа с raphael.js / svg
+* Socket.IO
+* Серверный js (node + express)
+* Одностраничные приложения (jquery mobile, backbone, angular)
+
 
