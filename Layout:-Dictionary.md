@@ -20,6 +20,7 @@
 * cont - content | container
 * col - column
 * ctrl - control
+* cls - close
 
 #D
 * def - default
