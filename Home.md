@@ -15,6 +15,7 @@
 * [[Ограничиваем popup по ширине|Layout:-Max-width-popup]]
 * [[Возим мышкой по логотипу Kelnik|Layout:-Logo]]
 * [[Словарь скоращений|Layout:-Dictionary]]
+* [[Проблемы с картами|Layout:-maps]]
 
 ### Перед релизом
 * [[Настраиваем robots.txt|Pre-release:-robots.txt]]
