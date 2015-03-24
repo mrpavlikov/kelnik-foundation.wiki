@@ -6,13 +6,22 @@
 ```json
 {
 	"auto_find_in_selection": true,
-	"color_scheme": "Packages/User/Colorsublime/themes/idleFingers.tmTheme",
+	"color_scheme": "Packages/User/Twilight (SL).tmTheme",
 	"default_line_ending": "unix",
 	"ensure_newline_at_eof_on_save": true,
 	"fallback_encoding": "Cyrillic (Windows 1251)",
+	"folder_exclude_patterns":
+	[
+		"node_modules",
+		".git",
+		".sass-cache"
+	],
+	"font_size": 10,
 	"highlight_modified_tabs": true,
 	"ignored_packages":
 	[
+		"Markdown",
+		"Git",
 		"Vintage"
 	],
 	"match_brackets_angle": true,
